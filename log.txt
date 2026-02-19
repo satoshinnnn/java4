@@ -1,0 +1,7 @@
+2024-05-20 | User: NguyenVanA | Action: BORROW | BookID: BK12345
+2024-05-21 | User: TranThiB | Action: RETURN | BookID: BK12345
+2024-05-22 | User: NguyenVanA | Action: BORROW | BookID: BK99999
+2024-05-23 | User: LeMinhC | Action: RETURN | BookID: BK88888
+2024-05-24 | User: NguyenVanA | Action: BORROW | BookID: BK11111
+2024-05-23 | User: LeMinhC | Action: RETURN | BookID: BK88888
+2024-05-23 | User: LeMinhC | Action: RETURN | BookID: BK88888
